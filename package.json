@@ -34,8 +34,8 @@
   },
   "homepage": "https://github.com/digitalservicebund/npm-package-example#readme",
   "devDependencies": {
-    "@commitlint/cli": "^20.4.2",
-    "@commitlint/config-conventional": "^20.4.2",
-    "lefthook": "^2.1.1"
+    "@commitlint/cli": "^21.0.1",
+    "@commitlint/config-conventional": "^21.0.1",
+    "lefthook": "^2.1.8"
   }
 }
