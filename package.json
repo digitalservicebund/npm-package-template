@@ -1,7 +1,7 @@
 {
-  "name": "@digitalservicebund/npm-package-example",
+  "name": "@digitalservicebund/npm-package-template",
   "version": "0.0.0-development",
-  "description": "example package",
+  "description": "Template to create npm packages.",
   "main": "index.js",
   "scripts": {
     "build": "cp src/index.js package.json README.md dist",
@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/digitalservicebund/npm-package-example.git"
+    "url": "git+ssh://git@github.com/digitalservicebund/npm-package-template.git"
   },
   "keywords": [],
   "author": "Joschka de Cuveland <joschka.decuveland@digitalservice.bund.de>",
@@ -32,7 +32,7 @@
       }
     ]
   },
-  "homepage": "https://github.com/digitalservicebund/npm-package-example#readme",
+  "homepage": "https://github.com/digitalservicebund/npm-package-template#readme",
   "devDependencies": {
     "@commitlint/cli": "^21.0.1",
     "@commitlint/config-conventional": "^21.0.1",

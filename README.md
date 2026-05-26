@@ -1,4 +1,4 @@
-# npm package example 
+# npm package template 
 
 Template for creating a DigitalService npm package, which you can release with one manual click or (if applicable) triggered automatically by an event. Requires consistent use of conventional commits!
 
