@@ -40,3 +40,14 @@ In case you just want to cherry pick for your existing package.
 * `npm install --save-dev @commitlint/cli @commitlint/config-conventional` + configuration in `commitlint.config.js`
 * `npm install --save-dev lefthook` + configuration in `lefthook.yml`
 
+## Publish the package
+The initial publishing of the package needs to be done manually by an admin of the npm organization. After that the package should only be published by the CI/CD pipeline.
+
+**Steps to publish an empty package**
+1. mkdir <package name>
+2. cd <package name>
+3. npm init -y
+4. npm pkg set name="@digitalservicebund/<package name>" version="0.0.0-development"
+5. npm login
+6. npm publish --access public
+7. Go to https://www.npmjs.com/package/@digitalservicebund/<package name> and configure the trusted publisher
