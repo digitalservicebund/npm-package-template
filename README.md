@@ -34,9 +34,9 @@ In case you just want to cherry pick for your existing package.
 
 * `package.json`: set `"version"` to `"0.0.0-development"` (optional, but recommended)
 * copy `.github/workflows/release.yml` and adapt to your needs. Make sure to not remove permissions and to keep the configuration of the `setup-node` action.
+* copy `.github/workflows/devguard-scan.yaml` and replace `devguard-asset-name: digitalservice/projects/platform/assets/npm-package-template` with the asset name for your project.
 
 ### For linting
 
 * `npm install --save-dev @commitlint/cli @commitlint/config-conventional` + configuration in `commitlint.config.js`
 * `npm install --save-dev lefthook` + configuration in `lefthook.yml`
-
