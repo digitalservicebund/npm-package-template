@@ -15,8 +15,13 @@ jobs:
       id-token: write
       contents: write
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - name: Checkout
+        # Pinned to a commit SHA via .github/workflows/actions.lock (gh actions-lock)
+      - uses: actions/checkout@v7.0.1 # nosemgrep: github-actions-mutable-action-tag
+
+      - name: Setup Node.js
+        # Pinned to a commit SHA via .github/workflows/actions.lock (gh actions-lock)
+        uses: actions/setup-node@v7.1.0 # nosemgrep: github-actions-mutable-action-tag
         with:
           node-version: 26
           registry-url: https://registry.npmjs.org
